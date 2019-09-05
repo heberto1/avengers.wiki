@@ -3,4 +3,4 @@
 * uno 
 * dps
 
-`prueba`
+luego `npm install`
